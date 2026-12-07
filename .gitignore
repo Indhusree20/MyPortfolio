@@ -8,8 +8,5 @@ dist/
 .env
 .env.local
 
-# Local runtime message storage
-server/storage/messages.json
-
 # Logs
 *.log
