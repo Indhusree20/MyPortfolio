@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { MotionConfig } from 'framer-motion';
+import { LenisProvider } from './context/LenisContext';
 import About from './components/About';
 import Achievements from './components/Achievements';
 import CertificateModal from './components/CertificateModal';
@@ -27,10 +28,11 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-[#080D1A] text-[#F8FAFC] flex flex-col">
+      <LenisProvider>
+        <div className="min-h-screen bg-[#031716] text-[#ECF7F8] flex flex-col">
         <a
           href="#main-content"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-xl focus:bg-[#3B82F6] focus:text-[#F8FAFC] focus:font-semibold"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-xl focus:bg-[#0C969C] focus:text-[#031716] focus:font-semibold"
         >
           Skip to main content
         </a>
@@ -70,7 +72,8 @@ export default function App() {
           isOpen={isResumeModalOpen}
           onClose={() => setIsResumeModalOpen(false)}
         />
-      </div>
+        </div>
+      </LenisProvider>
     </MotionConfig>
   );
 }

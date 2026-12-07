@@ -33,7 +33,7 @@ export default function ResumeModal({ isOpen, onClose }) {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={onClose}
-            className="fixed inset-0 bg-[#040711]/80 backdrop-blur-sm"
+            className="fixed inset-0 bg-[#010C0C]/85 backdrop-blur-sm"
           />
 
           <motion.div
@@ -41,17 +41,17 @@ export default function ResumeModal({ isOpen, onClose }) {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96, y: 16 }}
             transition={{ duration: 0.2 }}
-            className="relative z-10 w-full max-w-md rounded-3xl glass-navy border border-slate-700/80 p-6 sm:p-7 shadow-2xl"
+            className="relative z-10 w-full max-w-md rounded-3xl glass-navy border border-[#0A7075] p-6 sm:p-7 shadow-2xl"
           >
             <div className="flex items-start justify-between gap-3">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#3B82F6]/15 border border-[#3B82F6]/35 flex items-center justify-center text-[#22D3EE]">
+                <div className="w-10 h-10 rounded-xl bg-[#274D60]/70 border border-[#0A7075] flex items-center justify-center text-[#0C969C]">
                   <FileText className="w-5 h-5" />
                 </div>
                 <div>
                   <h3
                     id="resume-modal-title"
-                    className="font-display text-lg font-bold text-[#F8FAFC]"
+                    className="font-display text-lg font-bold text-[#ECF7F8]"
                   >
                     Resume File Not Uploaded Yet
                   </h3>
@@ -61,15 +61,15 @@ export default function ResumeModal({ isOpen, onClose }) {
                 type="button"
                 onClick={onClose}
                 aria-label="Close resume dialog"
-                className="w-8 h-8 rounded-lg bg-[#101A2D] border border-slate-700 text-[#94A3B8] hover:text-[#F8FAFC] flex items-center justify-center cursor-pointer"
+                className="w-8 h-8 rounded-lg bg-[#032F30] border border-[#0A7075] text-[#9EC3D2] hover:text-[#ECF7F8] flex items-center justify-center cursor-pointer"
               >
                 <X className="w-4 h-4" />
               </button>
             </div>
 
-            <p className="mt-4 text-sm text-[#CBD5E1] leading-relaxed">
+            <p className="mt-4 text-sm text-[#D8EFF4]/85 leading-relaxed">
               No PDF file was found at{' '}
-              <code className="px-1.5 py-0.5 rounded bg-[#080D1A] text-[#22D3EE] text-xs">
+              <code className="px-1.5 py-0.5 rounded bg-[#031716] text-[#6BA3BE] text-xs">
                 public{RESUME_PATH}
               </code>
               . Add your official resume PDF there to enable direct one-click downloads.
@@ -78,7 +78,7 @@ export default function ResumeModal({ isOpen, onClose }) {
             <div className="mt-6 flex flex-wrap items-center justify-end gap-3">
               <a
                 href={mailtoResumeRequest}
-                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-[#F8FAFC] bg-gradient-to-r from-[#3B82F6] to-[#8B5CF6] hover:from-[#2563EB] hover:to-[#7C3AED]"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-[#031716] bg-gradient-to-r from-[#0C969C] to-[#6BA3BE] hover:from-[#6BA3BE] hover:to-[#0C969C]"
               >
                 <Mail className="w-4 h-4" />
                 <span>Request via Email</span>
@@ -86,7 +86,7 @@ export default function ResumeModal({ isOpen, onClose }) {
               <button
                 type="button"
                 onClick={onClose}
-                className="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-[#94A3B8] hover:text-[#F8FAFC] bg-[#101A2D] border border-slate-700 cursor-pointer"
+                className="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-[#9EC3D2] hover:text-[#ECF7F8] bg-[#032F30] border border-[#0A7075] cursor-pointer"
               >
                 Close
               </button>

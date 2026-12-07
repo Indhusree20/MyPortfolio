@@ -9,8 +9,9 @@ import {
   MapPin,
   School,
 } from 'lucide-react';
+import { useLenisScroll } from '../context/LenisContext';
 import { PERSONAL_INFO } from '../data/portfolioData';
-import { Reveal } from './MotionPrimitives';
+import { Reveal, RevealCard } from './MotionPrimitives';
 import SectionHeading from './SectionHeading';
 
 const HIGHLIGHT_ICONS = {
@@ -24,14 +25,15 @@ const HIGHLIGHT_ICONS = {
 const PILLAR_ICONS = [Brain, Code2, Lightbulb];
 
 export default function About({ onDownloadResume, isCheckingResume }) {
+  const { scrollToSection } = useLenisScroll();
   return (
     <section
       id="about"
-      className="relative py-20 sm:py-24 bg-[#080D1A] bg-grid-dark border-t border-slate-800/60 text-[#F8FAFC] overflow-hidden"
+      className="relative py-20 sm:py-24 bg-oceanic-section border-t border-[#274D60]/45 text-[#ECF7F8] overflow-hidden"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-24 right-0 w-96 h-96 rounded-full bg-[#3B82F6]/10 blur-[130px]"
+        className="pointer-events-none absolute -top-24 right-0 w-96 h-96 rounded-full bg-[#0A7075]/18 blur-[130px]"
       />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -40,25 +42,24 @@ export default function About({ onDownloadResume, isCheckingResume }) {
           title="Driven by Curiosity,"
           highlight="Engineering & AI"
           subtitle="Pre-final year Artificial Intelligence & Data Science undergraduate combining full-stack development with practical machine learning."
-          theme="dark"
         />
 
         <div className="grid lg:grid-cols-12 gap-10 items-start">
           {/* Narrative Introduction + Quick Info Cards */}
           <div className="lg:col-span-7 space-y-8">
             <Reveal className="glass-navy animated-border-card rounded-3xl p-7 sm:p-9">
-              <p className="text-base sm:text-lg leading-relaxed text-[#CBD5E1]">
+              <p className="text-base sm:text-lg leading-relaxed text-[#D8EFF4]/90">
                 {PERSONAL_INFO.introduction}
               </p>
 
-              <div className="mt-7 pt-6 border-t border-slate-800/80 flex flex-wrap items-center gap-4">
+              <div className="mt-7 pt-6 border-t border-[#274D60]/60 flex flex-wrap items-center gap-4">
                 <button
                   type="button"
                   onClick={onDownloadResume}
                   disabled={isCheckingResume}
-                  className="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl text-sm font-semibold text-[#F8FAFC] bg-gradient-to-r from-[#3B82F6] to-[#8B5CF6] hover:from-[#2563EB] hover:to-[#7C3AED] shadow-md shadow-[#3B82F6]/20 transition-all duration-200 hover:-translate-y-0.5 cursor-pointer disabled:opacity-60"
+                  className="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl text-sm font-semibold text-[#031716] bg-gradient-to-r from-[#0C969C] to-[#6BA3BE] hover:from-[#6BA3BE] hover:to-[#0C969C] shadow-md shadow-[#031716]/40 transition-all duration-200 hover:-translate-y-0.5 cursor-pointer disabled:opacity-60"
                 >
-                  <Download className="w-4 h-4 text-[#F8FAFC]" />
+                  <Download className="w-4 h-4" />
                   <span>{isCheckingResume ? 'Checking...' : 'Download Resume'}</span>
                 </button>
 
@@ -66,9 +67,9 @@ export default function About({ onDownloadResume, isCheckingResume }) {
                   href="#contact"
                   onClick={(e) => {
                     e.preventDefault();
-                    document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
+                    scrollToSection('contact');
                   }}
-                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold text-[#22D3EE] bg-[#101A2D] hover:bg-[#172540] border border-slate-700/80 hover:border-[#22D3EE]/50 transition-colors"
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold text-[#ECF7F8] bg-white/[0.03] hover:bg-white/[0.07] border border-white/[0.12] hover:border-white/[0.2] transition-colors"
                 >
                   Let&apos;s Collaborate
                 </a>
@@ -80,17 +81,17 @@ export default function About({ onDownloadResume, isCheckingResume }) {
               {PERSONAL_INFO.aboutHighlights.map((item, idx) => {
                 const Icon = HIGHLIGHT_ICONS[item.label] || GraduationCap;
                 return (
-                  <Reveal key={item.label} delay={idx * 0.05}>
-                    <div className="h-full rounded-2xl glass-navy p-4 hover:border-[#3B82F6]/45 transition-all duration-200">
-                      <div className="w-8 h-8 rounded-lg bg-[#3B82F6]/15 border border-[#3B82F6]/30 text-[#22D3EE] flex items-center justify-center mb-3">
+                  <RevealCard key={item.label} index={idx} staggerMs={60}>
+                    <div className="h-full rounded-2xl glass-navy p-4 hover:border-[#0C969C]/60 transition-all duration-200">
+                      <div className="w-8 h-8 rounded-lg bg-[#274D60]/70 border border-[#0A7075] text-[#6BA3BE] flex items-center justify-center mb-3">
                         <Icon className="w-4 h-4" />
                       </div>
-                      <p className="text-[11px] font-semibold uppercase tracking-wider text-[#94A3B8]">
+                      <p className="text-[11px] font-semibold uppercase tracking-wider text-[#9EC3D2]">
                         {item.label}
                       </p>
-                      <p className="mt-1 text-sm font-bold text-[#F8FAFC]">{item.value}</p>
+                      <p className="mt-1 text-sm font-bold text-[#ECF7F8]">{item.value}</p>
                     </div>
-                  </Reveal>
+                  </RevealCard>
                 );
               })}
             </div>
@@ -101,23 +102,23 @@ export default function About({ onDownloadResume, isCheckingResume }) {
             {PERSONAL_INFO.focusPillars.map((pillar, idx) => {
               const Icon = PILLAR_ICONS[idx % PILLAR_ICONS.length];
               return (
-                <Reveal key={pillar.title} delay={0.08 * idx}>
-                  <div className="group rounded-2xl glass-navy p-6 hover:border-[#3B82F6]/45 transition-all duration-200">
+                <RevealCard key={pillar.title} index={idx} staggerMs={60}>
+                  <div className="group rounded-2xl glass-navy p-6 hover:border-[#0C969C]/60 transition-all duration-200">
                     <div className="flex items-start gap-4">
-                      <div className="w-11 h-11 shrink-0 rounded-xl bg-gradient-to-br from-[#3B82F6]/20 to-[#8B5CF6]/20 border border-[#3B82F6]/30 flex items-center justify-center text-[#22D3EE] group-hover:scale-105 transition-transform">
+                      <div className="w-11 h-11 shrink-0 rounded-xl bg-gradient-to-br from-[#0A7075]/60 to-[#274D60]/80 border border-[#0A7075] flex items-center justify-center text-[#0C969C] group-hover:text-[#6BA3BE] group-hover:scale-105 transition-all">
                         <Icon className="w-5 h-5" />
                       </div>
                       <div>
-                        <h3 className="font-display text-base sm:text-lg font-bold text-[#F8FAFC]">
+                        <h3 className="font-display text-base sm:text-lg font-bold text-[#ECF7F8]">
                           {pillar.title}
                         </h3>
-                        <p className="mt-1.5 text-sm leading-relaxed text-[#94A3B8]">
+                        <p className="mt-1.5 text-sm leading-relaxed text-[#9EC3D2]">
                           {pillar.description}
                         </p>
                       </div>
                     </div>
                   </div>
-                </Reveal>
+                </RevealCard>
               );
             })}
           </div>

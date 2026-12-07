@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 
 export function useActiveSection(sectionIds) {
-  const [activeId, setActiveId] = useState(sectionIds[0] || 'home');
+  const [activeId, setActiveId] = useState('');
 
   useEffect(() => {
     const elements = sectionIds
@@ -10,8 +10,20 @@ export function useActiveSection(sectionIds) {
 
     if (elements.length === 0) return undefined;
 
+    const handleTopReset = () => {
+      if (window.scrollY < 240) {
+        setActiveId('');
+      }
+    };
+
+    window.addEventListener('scroll', handleTopReset, { passive: true });
+
     const observer = new IntersectionObserver(
       (entries) => {
+        if (window.scrollY < 240) {
+          setActiveId('');
+          return;
+        }
         const visible = entries
           .filter((entry) => entry.isIntersecting)
           .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
@@ -27,7 +39,10 @@ export function useActiveSection(sectionIds) {
     );
 
     elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+    return () => {
+      window.removeEventListener('scroll', handleTopReset);
+      observer.disconnect();
+    };
   }, [sectionIds]);
 
   return activeId;

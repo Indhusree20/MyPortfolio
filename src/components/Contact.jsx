@@ -101,11 +101,11 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="relative py-20 sm:py-24 bg-[#080D1A] bg-grid-dark border-t border-slate-800/60 text-[#F8FAFC] overflow-hidden"
+      className="relative py-20 sm:py-24 bg-oceanic-section border-t border-[#274D60]/45 text-[#ECF7F8] overflow-hidden"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-24 left-1/3 w-96 h-96 rounded-full bg-[#3B82F6]/10 blur-[130px]"
+        className="pointer-events-none absolute -bottom-24 left-1/3 w-96 h-96 rounded-full bg-[#0A7075]/18 blur-[130px]"
       />
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -114,66 +114,65 @@ export default function Contact() {
           title="Let's Build Something"
           highlight="Amazing Together."
           subtitle="I'm always interested in exploring innovative ideas, collaborating on exciting projects, and connecting with people who share a passion for technology."
-          theme="dark"
         />
 
         <div className="grid lg:grid-cols-12 gap-8 items-start">
           {/* Contact Information Column */}
           <Reveal className="lg:col-span-5 space-y-4">
-            <div className="rounded-3xl glass-navy animated-border-card text-[#F8FAFC] p-7 sm:p-8">
+            <div className="rounded-3xl glass-navy animated-border-card text-[#ECF7F8] p-7 sm:p-8">
               <h3 className="font-display text-xl font-bold">Direct Contact Details</h3>
-              <p className="mt-2 text-sm text-[#94A3B8] leading-relaxed">
+              <p className="mt-2 text-sm text-[#9EC3D2] leading-relaxed">
                 Compose a message below or reach out directly via email, LinkedIn, or GitHub.
               </p>
 
               <div className="mt-6 space-y-4">
                 <a
                   href={`mailto:${PERSONAL_INFO.email}`}
-                  className="flex items-center gap-3.5 p-3.5 rounded-2xl bg-[#101A2D]/85 border border-slate-800 hover:border-[#3B82F6]/60 transition-colors group"
+                  className="flex items-center gap-3.5 p-3.5 rounded-2xl bg-[#032F30]/85 border border-[#274D60] hover:border-[#0C969C] transition-colors group"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-[#3B82F6]/15 text-[#22D3EE] flex items-center justify-center shrink-0">
+                  <div className="w-10 h-10 rounded-xl bg-[#274D60]/75 text-[#0C969C] flex items-center justify-center shrink-0">
                     <Mail className="w-4 h-4" />
                   </div>
                   <div className="min-w-0">
-                    <p className="text-[11px] uppercase tracking-wider text-[#94A3B8] font-semibold">
+                    <p className="text-[11px] uppercase tracking-wider text-[#9EC3D2] font-semibold">
                       Email
                     </p>
-                    <p className="text-sm font-medium text-[#F8FAFC] group-hover:text-[#22D3EE] truncate transition-colors">
+                    <p className="text-sm font-medium text-[#ECF7F8] group-hover:text-[#6BA3BE] truncate transition-colors">
                       {PERSONAL_INFO.email}
                     </p>
                   </div>
                 </a>
 
-                <div className="flex items-center gap-3.5 p-3.5 rounded-2xl bg-[#101A2D]/85 border border-slate-800">
-                  <div className="w-10 h-10 rounded-xl bg-[#8B5CF6]/15 text-[#A78BFA] flex items-center justify-center shrink-0">
+                <div className="flex items-center gap-3.5 p-3.5 rounded-2xl bg-[#032F30]/85 border border-[#274D60]">
+                  <div className="w-10 h-10 rounded-xl bg-[#274D60]/75 text-[#6BA3BE] flex items-center justify-center shrink-0">
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div>
-                    <p className="text-[11px] uppercase tracking-wider text-[#94A3B8] font-semibold">
+                    <p className="text-[11px] uppercase tracking-wider text-[#9EC3D2] font-semibold">
                       Location
                     </p>
-                    <p className="text-sm font-medium text-[#F8FAFC]">{PERSONAL_INFO.location}</p>
+                    <p className="text-sm font-medium text-[#ECF7F8]">{PERSONAL_INFO.location}</p>
                   </div>
                 </div>
               </div>
 
-              <div className="mt-6 pt-6 border-t border-slate-800 flex flex-wrap gap-3">
+              <div className="mt-6 pt-6 border-t border-[#274D60]/60 flex flex-wrap gap-3">
                 <a
                   href={linkedinUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold bg-[#101A2D] hover:bg-[#172540] border border-slate-700/80 text-[#F8FAFC] transition-colors"
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold bg-[#032F30] hover:bg-[#274D60]/80 border border-[#0A7075] text-[#ECF7F8] transition-colors"
                 >
-                  <FaLinkedinIn className="w-3.5 h-3.5 text-[#3B82F6]" />
+                  <FaLinkedinIn className="w-3.5 h-3.5 text-[#0C969C]" />
                   <span>LinkedIn</span>
                 </a>
                 <a
                   href={githubUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold bg-[#101A2D] hover:bg-[#172540] border border-slate-700/80 text-[#F8FAFC] transition-colors"
+                  className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold bg-[#032F30] hover:bg-[#274D60]/80 border border-[#0A7075] text-[#ECF7F8] transition-colors"
                 >
-                  <FaGithub className="w-3.5 h-3.5 text-[#22D3EE]" />
+                  <FaGithub className="w-3.5 h-3.5 text-[#0C969C]" />
                   <span>GitHub</span>
                 </a>
               </div>
@@ -191,7 +190,7 @@ export default function Contact() {
                 <div>
                   <label
                     htmlFor="contact-name"
-                    className="block text-xs font-semibold uppercase tracking-wider text-[#CBD5E1] mb-2"
+                    className="block text-xs font-semibold uppercase tracking-wider text-[#D8EFF4]/90 mb-2"
                   >
                     Name
                   </label>
@@ -204,12 +203,12 @@ export default function Contact() {
                     placeholder="Your name"
                     aria-invalid={Boolean(errors.name)}
                     aria-describedby={errors.name ? 'error-name' : undefined}
-                    className={`w-full px-4 py-3 rounded-xl bg-[#080D1A]/85 border text-sm text-[#F8FAFC] placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-[#3B82F6]/35 ${
-                      errors.name ? 'border-red-500' : 'border-slate-700/80 focus:border-[#3B82F6]'
+                    className={`w-full px-4 py-3 rounded-xl bg-[#031716]/90 border text-sm text-[#ECF7F8] placeholder:text-[#9EC3D2]/50 focus:outline-none focus:ring-2 focus:ring-[#0C969C]/40 ${
+                      errors.name ? 'border-red-400' : 'border-[#0A7075] focus:border-[#0C969C]'
                     }`}
                   />
                   {errors.name && (
-                    <p id="error-name" className="mt-1.5 text-xs text-red-400">
+                    <p id="error-name" className="mt-1.5 text-xs text-red-300">
                       {errors.name}
                     </p>
                   )}
@@ -218,7 +217,7 @@ export default function Contact() {
                 <div>
                   <label
                     htmlFor="contact-email"
-                    className="block text-xs font-semibold uppercase tracking-wider text-[#CBD5E1] mb-2"
+                    className="block text-xs font-semibold uppercase tracking-wider text-[#D8EFF4]/90 mb-2"
                   >
                     Email
                   </label>
@@ -231,12 +230,12 @@ export default function Contact() {
                     placeholder="you@example.com"
                     aria-invalid={Boolean(errors.email)}
                     aria-describedby={errors.email ? 'error-email' : undefined}
-                    className={`w-full px-4 py-3 rounded-xl bg-[#080D1A]/85 border text-sm text-[#F8FAFC] placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-[#3B82F6]/35 ${
-                      errors.email ? 'border-red-500' : 'border-slate-700/80 focus:border-[#3B82F6]'
+                    className={`w-full px-4 py-3 rounded-xl bg-[#031716]/90 border text-sm text-[#ECF7F8] placeholder:text-[#9EC3D2]/50 focus:outline-none focus:ring-2 focus:ring-[#0C969C]/40 ${
+                      errors.email ? 'border-red-400' : 'border-[#0A7075] focus:border-[#0C969C]'
                     }`}
                   />
                   {errors.email && (
-                    <p id="error-email" className="mt-1.5 text-xs text-red-400">
+                    <p id="error-email" className="mt-1.5 text-xs text-red-300">
                       {errors.email}
                     </p>
                   )}
@@ -246,7 +245,7 @@ export default function Contact() {
               <div>
                 <label
                   htmlFor="contact-subject"
-                  className="block text-xs font-semibold uppercase tracking-wider text-[#CBD5E1] mb-2"
+                  className="block text-xs font-semibold uppercase tracking-wider text-[#D8EFF4]/90 mb-2"
                 >
                   Subject
                 </label>
@@ -259,12 +258,12 @@ export default function Contact() {
                   placeholder="Project collaboration, opportunity, or hello"
                   aria-invalid={Boolean(errors.subject)}
                   aria-describedby={errors.subject ? 'error-subject' : undefined}
-                  className={`w-full px-4 py-3 rounded-xl bg-[#080D1A]/85 border text-sm text-[#F8FAFC] placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-[#3B82F6]/35 ${
-                    errors.subject ? 'border-red-500' : 'border-slate-700/80 focus:border-[#3B82F6]'
+                  className={`w-full px-4 py-3 rounded-xl bg-[#031716]/90 border text-sm text-[#ECF7F8] placeholder:text-[#9EC3D2]/50 focus:outline-none focus:ring-2 focus:ring-[#0C969C]/40 ${
+                    errors.subject ? 'border-red-400' : 'border-[#0A7075] focus:border-[#0C969C]'
                   }`}
                 />
                 {errors.subject && (
-                  <p id="error-subject" className="mt-1.5 text-xs text-red-400">
+                  <p id="error-subject" className="mt-1.5 text-xs text-red-300">
                     {errors.subject}
                   </p>
                 )}
@@ -273,7 +272,7 @@ export default function Contact() {
               <div>
                 <label
                   htmlFor="contact-message"
-                  className="block text-xs font-semibold uppercase tracking-wider text-[#CBD5E1] mb-2"
+                  className="block text-xs font-semibold uppercase tracking-wider text-[#D8EFF4]/90 mb-2"
                 >
                   Message
                 </label>
@@ -286,12 +285,12 @@ export default function Contact() {
                   placeholder="Share a bit about what you'd like to discuss..."
                   aria-invalid={Boolean(errors.message)}
                   aria-describedby={errors.message ? 'error-message' : undefined}
-                  className={`w-full px-4 py-3 rounded-xl bg-[#080D1A]/85 border text-sm text-[#F8FAFC] placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-[#3B82F6]/35 resize-y ${
-                    errors.message ? 'border-red-500' : 'border-slate-700/80 focus:border-[#3B82F6]'
+                  className={`w-full px-4 py-3 rounded-xl bg-[#031716]/90 border text-sm text-[#ECF7F8] placeholder:text-[#9EC3D2]/50 focus:outline-none focus:ring-2 focus:ring-[#0C969C]/40 resize-y ${
+                    errors.message ? 'border-red-400' : 'border-[#0A7075] focus:border-[#0C969C]'
                   }`}
                 />
                 {errors.message && (
-                  <p id="error-message" className="mt-1.5 text-xs text-red-400">
+                  <p id="error-message" className="mt-1.5 text-xs text-red-300">
                     {errors.message}
                   </p>
                 )}
@@ -302,12 +301,12 @@ export default function Contact() {
                   role="status"
                   className={`flex items-start gap-2.5 rounded-xl p-3.5 text-xs sm:text-sm ${
                     status.type === 'success'
-                      ? 'bg-emerald-950/60 text-emerald-200 border border-emerald-500/40'
+                      ? 'bg-[#032F30] text-[#D8EFF4] border border-[#0C969C]/60'
                       : 'bg-red-950/60 text-red-200 border border-red-500/40'
                   }`}
                 >
                   {status.type === 'success' ? (
-                    <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5 text-emerald-400" />
+                    <CheckCircle2 className="w-4 h-4 shrink-0 mt-0.5 text-[#0C969C]" />
                   ) : (
                     <AlertCircle className="w-4 h-4 shrink-0 mt-0.5 text-red-400" />
                   )}
@@ -318,7 +317,7 @@ export default function Contact() {
               <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
                 <button
                   type="submit"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-[#F8FAFC] bg-gradient-to-r from-[#3B82F6] to-[#8B5CF6] hover:from-[#2563EB] hover:to-[#7C3AED] shadow-md shadow-[#3B82F6]/20 transition-all cursor-pointer"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm font-semibold text-[#031716] bg-gradient-to-r from-[#0C969C] to-[#6BA3BE] hover:from-[#6BA3BE] hover:to-[#0C969C] shadow-md transition-all cursor-pointer"
                 >
                   <Send className="w-4 h-4" />
                   <span>Compose in Email App</span>
@@ -327,16 +326,16 @@ export default function Contact() {
                 <button
                   type="button"
                   onClick={handleCopyMessage}
-                  className="inline-flex items-center gap-2 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-[#CBD5E1] bg-[#101A2D] hover:bg-[#172540] border border-slate-700/80 transition-colors cursor-pointer"
+                  className="inline-flex items-center gap-2 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-[#ECF7F8] bg-[#032F30] hover:bg-[#274D60]/80 border border-[#0A7075] transition-colors cursor-pointer"
                 >
                   {copied ? (
                     <>
-                      <Check className="w-4 h-4 text-emerald-400" />
+                      <Check className="w-4 h-4 text-[#0C969C]" />
                       <span>Copied to Clipboard</span>
                     </>
                   ) : (
                     <>
-                      <Copy className="w-4 h-4" />
+                      <Copy className="w-4 h-4 text-[#0C969C]" />
                       <span>Copy Message</span>
                     </>
                   )}

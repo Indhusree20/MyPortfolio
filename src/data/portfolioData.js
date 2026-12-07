@@ -11,12 +11,13 @@ export const PERSONAL_INFO = {
     'Technology Enthusiast',
   ],
   heroTagline:
-    'Building intelligent solutions and meaningful digital experiences through technology, creativity, and continuous learning.',
+    'Developing machine learning pipelines, computer vision systems, and full-stack web applications with Python, React, and modern cloud tooling.',
   location: 'Coimbatore, Tamil Nadu, India',
   shortLocation: 'Coimbatore',
   email: 'indhusreem2006@gmail.com',
-  // Transparent studio cutout portrait merged into the Hero 3D stage
+  // Transparent-background cutout portrait with graceful fallback
   profileImage: '/images/profile-cutout.png',
+  profileFallbackImage: '/images/hero-profile.jpg',
   introduction:
     'I am a passionate and aspiring technology enthusiast with a strong interest in software development, emerging technologies, and problem-solving. I enjoy exploring innovative ideas, building creative solutions, and continuously expanding my technical knowledge. I am driven by curiosity, creativity, and a commitment to learning. My goal is to leverage technology to solve real-world challenges while growing as a skilled professional and making a meaningful impact through my work.',
   aboutHighlights: [
@@ -46,14 +47,11 @@ export const PERSONAL_INFO = {
 };
 
 export const NAVIGATION_ITEMS = [
-  { id: 'home', label: 'Home' },
   { id: 'about', label: 'About' },
-  { id: 'education', label: 'Education' },
-  { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
   { id: 'experience', label: 'Experience' },
+  { id: 'skills', label: 'Skills' },
   { id: 'achievements', label: 'Achievements' },
-  { id: 'certifications', label: 'Certifications' },
   { id: 'contact', label: 'Contact' },
 ];
 
@@ -421,7 +419,7 @@ export const CODING_PROFILES = [
     description: 'Open-source repositories, full-stack web apps, and machine learning projects.',
     highlights: ['Full-Stack & AI Repositories'],
     iconKey: 'github',
-    accent: 'from-[#3B82F6]/20 to-[#22D3EE]/10',
+    accent: 'from-[#0A7075]/40 to-[#0C969C]/15',
   },
   {
     id: 'linkedin',
@@ -431,7 +429,7 @@ export const CODING_PROFILES = [
     description: 'Academic journey, technical milestones, certifications, and professional network.',
     highlights: ['KIT · B.Tech AI & DS'],
     iconKey: 'linkedin',
-    accent: 'from-[#3B82F6]/25 to-[#8B5CF6]/15',
+    accent: 'from-[#274D60]/50 to-[#6BA3BE]/20',
   },
   {
     id: 'leetcode',
@@ -441,7 +439,7 @@ export const CODING_PROFILES = [
     description: 'Data structures, algorithms, and consistent problem-solving practice.',
     highlights: ['Max Rating: 1588', '500+ Solved', 'Top 30.7%'],
     iconKey: 'leetcode',
-    accent: 'from-[#F59E0B]/20 to-[#8B5CF6]/10',
+    accent: 'from-[#0C969C]/35 to-[#6BA3BE]/15',
   },
   {
     id: 'codechef',
@@ -451,7 +449,7 @@ export const CODING_PROFILES = [
     description: 'Competitive programming challenges and contest ratings.',
     highlights: ['2 Star', 'Max Rating: 1482', '500+ Solved'],
     iconKey: 'codechef',
-    accent: 'from-[#8B5CF6]/20 to-[#3B82F6]/10',
+    accent: 'from-[#032F30]/70 to-[#0A7075]/30',
   },
   {
     id: 'codolio',
@@ -461,6 +459,6 @@ export const CODING_PROFILES = [
     description: 'Unified coding portfolio aggregating problem-solving consistency across platforms.',
     highlights: ['1100+ Solved', '111 Contests'],
     iconKey: 'codolio',
-    accent: 'from-[#22D3EE]/20 to-[#3B82F6]/10',
+    accent: 'from-[#6BA3BE]/25 to-[#274D60]/35',
   },
 ];
